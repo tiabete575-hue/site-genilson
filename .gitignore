@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Arquivos-fonte e versões antigas preservados apenas localmente
+src/assets/
+public/images/genilson-hidraulica.webp
+public/images/genilson-montagem-moveis.webp
+public/images/genilson-pequenos-reparos.webp
+public/images/genilson-pintura-altura.webp

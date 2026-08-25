@@ -16,4 +16,3 @@ pnpm build
 ```
 
 O conteúdo compilado será criado na pasta `dist`.
-

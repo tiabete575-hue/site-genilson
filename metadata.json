@@ -1,0 +1,6 @@
+{
+  "name": "Martins Rodrigues — Pinturas e Soluções (Genilson)",
+  "description": "Landing page de alta conversão para serviços de pintura predial, trabalho em altura (rapel), reformas, montagem de móveis, hidráulica e elétrica do Genilson (Martins Rodrigues) em Brasília e DF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://martinsrodrigues.com.br/</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://martinsrodrigues.com.br/images/hero-genilson.webp</image:loc>
+      <image:title>Genilson Martins Rodrigues - Martins Rodrigues Pinturas e Soluções</image:title>
+      <image:caption>Serviços de pintura predial em altura, reformas e manutenção no DF</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://martinsrodrigues.com.br/images/genilson-pintura-altura-v2.webp</image:loc>
+      <image:title>Pintura Predial em Altura Rapel DF</image:title>
+      <image:caption>Trabalho em altura com segurança e cinto de rapel NR-35</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://martinsrodrigues.com.br/images/genilson-hidraulica-v2.webp</image:loc>
+      <image:title>Instalações Hidráulicas sob Pias em Brasília</image:title>
+      <image:caption>Conserto e manutenção sob pias de cozinha e banheiros</image:caption>
+    </image:image>
+  </url>
+</urlset>
